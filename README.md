@@ -2,7 +2,9 @@
 
 # Hey, I'm Crz4k 👋
 
-German 🇩🇪. I make plugins and other stuff for my PC.
+![German](https://img.shields.io/badge/%F0%9F%87%A9%F0%9F%87%AA_German-DD0000?style=for-the-badge)
+
+I make plugins and other stuff for my PC.
 
 > *"the more you larp, the less you larp"*
 
