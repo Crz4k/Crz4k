@@ -2,9 +2,7 @@
 
 # Hey, I'm Crz4k 👋
 
-I make things for my PC. If something doesn't work the way I want it to, I try to change it.
-
-It started with a volume knob that wouldn't control just Spotify. Now it has its own plugin, with cover art on the keys, and there's a Soundpad one too.
+German 🇩🇪. I make plugins and other stuff for my PC.
 
 > *"the more you larp, the less you larp"*
 
