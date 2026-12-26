@@ -24,3 +24,4 @@ I make plugins and other stuff for my PC.
 ## 🔜 Coming next
 
 More projects, and not just Stream Dock ones.
+Coming soon-A smart simple file sorter
