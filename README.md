@@ -22,6 +22,5 @@ I make plugins and other stuff for my PC.
 ![Spotify](https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white)
 
 ## 🔜 Coming next
-
-More projects, and not just Stream Dock ones.
-Coming soon-A smart simple file sorter
+-A Keyboard Tester
+-A smart simple file sorter
