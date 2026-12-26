@@ -8,19 +8,20 @@ I make plugins and other stuff for my PC.
 
 > *"the more you larp, the less you larp"*
 
-## 🚀 Projects
+##  Projects
 
 | Project | What it does |
 | --- | --- |
 | [🎵 Spotify Knob](https://github.com/Crz4k/Spotify-knob) | Spotify volume knob, playback keys and Now Playing cover art. No Premium needed |
 | [🔊 Soundpad Keys](https://github.com/Crz4k/soundpad-keys) | Play and stop Soundpad sounds from Stream Dock keys |
 
-## 🧰 Tools
+##  Tools
 
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Spotify](https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white)
 
-## 🔜 Coming next
+##  Coming next
 -A Keyboard Tester
+
 -A smart simple file sorter
